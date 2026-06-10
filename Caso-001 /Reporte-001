@@ -1,0 +1,46 @@
+001 
+Analista: Cesar Tapia
+Categoria: Phishing / Scam
+Estado: Confirmado
+Date: mar, 9 de jun de 2026, 07:25
+Sender: info@cream-age.com 
+Contenido del mensaje :
+"Urgent Notice: Unclaimed $118,507.36 found on your IP. Claim instantly" Acompañado de un enlace externo 
+Indicaciones de Compromiso
+Dominio : midcairointernationalschool.com
+URL observada http://midcairointernationalschool.com/?z9osrp
+Direccion Ip Asociada: 132.145.99.166
+Nameservers: Angela.ns.cloudflare.com|Cory.ns.cloudflare.com
+Tecnicas compuestas por el atacante : 
+Ingenieria Social ; Promesas de dinero|Generacion de Urgencia|Mensaje llamativo | Enlace externo.
+Posible objetivo: Robo de credenciales|Redireccionamiento a paginas fraudulentas|Captura de informacion personal|Distribucion de contenido malicioso
+Analisis de Reputacion:
+VirusTotal:
+Resutado observado :
+Fortinet: Phishing
+Netcraft: Malicious
+AlphaMountain: Suspicious
+Multiples motores de seguridad identifican actividad sospechosa asociada al dominio.
+URLScan:
+Se observo activida HTTP asociada al dominio
+Google Safe Browsing:
+Calificacion: Malicious
+
+Evaluacion del Riesgo
+Impacto: Alto
+Probabilidad:Medio
+Nivel de Riesgo: Alto
+
+La combinacion de ingenieria social , reputacion negativa y detecciones por parte de multiples motores de seguridad permite clasificar el incidente como una campaña potencial de phishing
+
+Recomendaciones 
+1.Bloquear el dominio en contrones DNS y Proxy
+2.Bloquear la IP asociada cuando corresponda
+3.Buscar accesos Historicos al dominio
+4.Revisar registros de DNS internos
+5.Concientizar a los usuarios sob mensajes que prometen recompensas economicas
+6.Agregar los IOC identificados a listas de monitoreo
+
+Conclusion:
+El analisis del correo electronico y del dominio asiciado indica una alta probabilidad de actividad relacionada con phishing o fraude mediante ingenieria social.
+La evidencia recopilada permite considerar el dominio como malicioso hasta desmostrar lo contrario y justifica su bloqueo preventivo dentro de un entorno corporativo.
